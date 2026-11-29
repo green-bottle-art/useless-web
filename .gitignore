@@ -1,6 +1,7 @@
+# Dependencies
 node_modules/
 
-# Build outputs 
+# Build outputs
 dist/
 dist-ssr/
 
@@ -12,7 +13,7 @@ npm-debug.log*
 .env
 .env.local
 
-# OS & Editor files
+# OS & Editor files (mengabaikan semua isi .vscode kecuali rekomendasi ekstensi)
 .DS_Store
 .vscode/*
 !.vscode/extensions.json
